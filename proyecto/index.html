@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>Administrador de Pacientes</title>
+    <link rel="stylesheet" href="css/bootstrap.css">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <h2 class="text-center my-5 titulo">Reserva de Vuelos</h2>
+    <div class="container mt-5 p-5">
+        <div id="contenido" class="row">
+            <div class="col-md-6 agregar-cita">
+                <form id="nueva-cita">
+                    <legend class="mb-4">Datos del Cliente</legend>
+                    <div class="form-group row">
+                        <label class="col-sm-4 col-lg-4 col-form-label">Nombre Completo:</label>
+                        <div class="col-sm-8 col-lg-8">
+                            <input type="text" id="nombre" name="nombre" class="form-control" placeholder="Jesus Torrealba">
+                        </div>
+                    </div>
+                    <div class="form-group row">
+                        <label class="col-sm-4 col-lg-4 col-form-label">Correo:</label>
+                        <div class="col-sm-8 col-lg-8">
+                            <input type="email" id="email" name="email" class="form-control"  placeholder="jose24@gmail.com">
+                        </div>
+                    </div>
+                    <div class="form-group row">
+                        <label class="col-sm-4 col-lg-4 col-form-label">Teléfono:</label>
+                        <div class="col-sm-8 col-lg-8">
+                            <input type="tel" id="telefono" name="telefono" class="form-control"  placeholder="Número de Teléfono">
+                        </div>
+                    </div>
+                    <div class="form-group row">
+                       <!-- <div class="col"> -->
+                        <!-- <input type="radio" id="opcion1" name="tipoVuelo" value="Ida y vuelta"> -->
+                        <!-- <label for="opcion1">Ida y vuelta</label> -->
+                            <!-- <div class=" row"> -->
+
+                               <!-- <div class="col"> -->
+                                    <label class="col-sm-4 col-lg-4 col-form-label">Fecha de partida:</label>
+                                    <div class="col-sm-8 col-lg-8">
+                                        <input type="date" id="fecha" name="fecha" class="form-control">
+                                    </div>
+
+
+                                    <label class="col-sm-4 col-lg-4 col-form-label">Hora de partida:</label>
+                                    <div class="col-sm-8 col-lg-8">
+                                        <input type="time" id="hora" name="hora" class="form-control">
+                                    </div>
+                               <!-- </div> -->
+                                
+                                <!-- <div class="col"> -->
+                                    
+                                        <!-- <label class="col-sm-4 col-lg-4 col-form-label">Fecha de retorno:</label>
+                                        <div class="col-sm-8 col-lg-">
+                                            <input type="date" id="fecha" name="fecha" class="form-control">
+                                        </div>
+                                    
+
+                                   
+                                        <label class="col-sm-4 col-lg-4 col-form-label">Hora de retorno:</label>
+                                        <div class="col-sm-8 col-lg-8">
+                                            <input type="time" id="hora" name="hora" class="form-control">
+                                        </div>
+                                     -->
+                    
+                                <!-- </div> -->
+                            <!-- </div> -->
+                       <!-- </div> -->
+
+                        <!-- <div class="row">
+                            <input type="radio" id="opcion2" name="tipoVuelo" value="no retorno">
+                        <label for="opcion2">No retorno</label>
+                            <div class="form-group col">
+                                <label class="col-sm-4 col-lg-4 col-form-label">Fecha:</label>
+                                <div class="col-sm-4 col-lg-4">
+                                    <input type="date" id="fecha" name="fecha" class="form-control">
+                                </div>
+
+                                <label class="col-sm-4 col-lg-4 col-form-label">Hora:</label>
+                                <div class="col-sm-4 col-lg-4">
+                                    <input type="time" id="hora" name="hora" class="form-control">
+                                </div>
+                            </div>
+                        </div> -->
+                    </div>
+                    <!-- <div class="form-group row">
+                        <label class="col-sm-4 col-lg-4 col-form-label">Hora:</label>
+                        <div class="col-sm-8 col-lg-8">
+                            <input type="time" id="hora" name="hora" class="form-control">
+                        </div>
+                    </div> -->
+
+                    <div class="form-group row">
+                        <label class="col-sm-4 col-lg-4 col-form-label">Recorrido</label>
+                        <div class="col-sm-4 col-lg-4">
+                            <input id="origen" name="origen" class="form-control" placeholder="Origen">
+                        </div>
+                        <div class="col-sm-4 col-lg-4">
+                            <input id="destino" name="destino" class="form-control" placeholder="Destino">
+                        </div>
+                    </div>
+
+                    <div class="form-group row">
+                        <label class="col-sm-4 col-lg-4 col-form-label">Asientos</label>
+                        <div class="col-sm-8 col-lg-8">
+                            <select class="form-control" name="asientos" id="asientos">
+                                <option value="">clases</option>
+                                <option>Economico</option>
+                                <option >Empresarial</option>
+                                <option>Primera clase</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="form-group row">
+                        <label class="col-sm-4 col-lg-4 col-form-label">Pasajeros</label>
+                        <div class="col-sm-8 col-lg-8">
+                            <select class="form-control" name="pasajeros" id="pasajeros">
+                                <option value=""></option>
+                                <option>Adultos (18 o mas)</option>
+                                <option>Jovenes (13 a 17)</option>
+                                <option>Ninos (0 a 12)</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                            <button type="submit" class="btn btn-success w-100 d-block">Crear Reserva</button>
+                    </div>
+                </form>
+            </div>
+            <div class="col-md-6">
+                <h2 id="administra" class="mb-4 text-center">Reservas</h2>
+                <ul id="citas" class="list-group lista-citas"></ul>
+
+                <!--'Eliminar <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 14l2-2m0 0l2-2m-2 2l-2-2m2 2l2 2m7-2a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>';-->
+                <!--'Editar <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15.232 5.232l3.536 3.536m-2.036-5.036a2.5 2.5 0 113.536 3.536L6.5 21.036H3v-3.572L16.732 3.732z"></path></svg>'-->
+            </div>
+        </div> <!--.row-->
+    </div><!--.container-->
+
+    <script src="js/citas.js"></script>
+</body>
+</html>
